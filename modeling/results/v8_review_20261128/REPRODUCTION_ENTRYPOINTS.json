@@ -1,0 +1,35 @@
+{
+  "working_directory": "repository root",
+  "path_policy": "NEW_* means unused output path, never overwrite frozen directories; NEW_EXACT and NEW_EXTENDED stages intentionally add their distinct products to the same respective reconstruction directory. NEW_REPLAY is a new parent whose model subdirectories are unused. Commands after reconstruction use its files.",
+  "commands": [
+    "python -B modeling/src/verify_handoff.py",
+    "python -B modeling/src/review_v8_sources.py --out NEW_SOURCE_AUDIT.json",
+    "python -B modeling/src/correct_taf_v8.py --out NEW_EXACT",
+    "python -B modeling/src/correct_taf_v8.py --out NEW_EXACT --vrb-sensitivity",
+    "python -B modeling/src/correct_taf_v8.py --segments NEW_EXACT/taf_prevailing_corrected.csv.gz --out NEW_EXTENDED --screen",
+    "python -B modeling/src/correct_taf_v8.py --segments NEW_EXACT/taf_prevailing_corrected.csv.gz --flags NEW_EXTENDED/diagnostic_inventory.csv --raw modeling/data/taf_v8/extended_exact/original_products --out NEW_EXTENDED",
+    "python -B modeling/src/run_weather_v8.py --taf NEW_EXACT/taf_prevailing_corrected.csv.gz --out NEW_REPLAY/corrected_binary",
+    "python -B modeling/src/run_weather_v8.py --taf NEW_EXACT/taf_prevailing_vrb_sensitivity.csv.gz --reference NEW_REPLAY/corrected_binary --out NEW_REPLAY/vrb_sensitivity",
+    "python -B modeling/src/weather_joint_v8.py --taf NEW_EXACT/taf_prevailing_corrected.csv.gz --corrected-weather NEW_REPLAY/corrected_binary/taf_monthly.csv --out NEW_REPLAY/joint",
+    "python -B modeling/src/run_weather_v8.py --taf NEW_EXTENDED/taf_prevailing_corrected.csv.gz --reference NEW_REPLAY/corrected_binary --out NEW_REPLAY/extended_exact_binary",
+    "python -B modeling/src/weather_joint_v8.py --taf NEW_EXTENDED/taf_prevailing_corrected.csv.gz --corrected-weather NEW_REPLAY/extended_exact_binary/taf_monthly.csv --out NEW_REPLAY/extended_exact_joint",
+    "python -B modeling/src/audit_taf_repair_exposure_v8.py --out NEW_REPLAY/source_exposure",
+    "python -B modeling/src/audit_v8_branch_exposure.py --source-audit NEW_SOURCE_AUDIT.json --out NEW_BRANCH_EXPOSURE",
+    "python -B modeling/src/review_v8_results.py --results NEW_REPLAY --out NEW_COMPARISON.json",
+    "python -B modeling/src/check_all.py --out NEW_TESTS"
+  ],
+  "original_exact_arguments_and_elapsed": "RUN_RECEIPT.json",
+  "not_a_claim_of_new_source_download": true,
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  }
+}

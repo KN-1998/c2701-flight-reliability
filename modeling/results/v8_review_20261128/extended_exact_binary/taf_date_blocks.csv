@@ -1,0 +1,7 @@
+threshold_minutes,contrast,block_days,n,estimate,low,high,valid_reps,interpretation
+15,schedule_plus_origin_taf_minus_schedule_proxy_only,1,1373557,-0.005328586509453717,-0.006598050992133562,-0.004269487594692567,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,schedule_plus_origin_taf_minus_schedule_proxy_only,7,1373557,-0.005328586509453717,-0.006786942518742211,-0.004215580572009997,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,schedule_plus_origin_taf_minus_schedule_proxy_only,14,1373557,-0.005328586509453717,-0.006913313676333919,-0.0042813573353285865,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,schedule_plus_origin_taf_minus_schedule_proxy_only,1,1373557,-0.002973289602590236,-0.00391801729731969,-0.0021288233007158777,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,schedule_plus_origin_taf_minus_schedule_proxy_only,7,1373557,-0.002973289602590236,-0.004056901907287717,-0.00214259128713411,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,schedule_plus_origin_taf_minus_schedule_proxy_only,14,1373557,-0.002973289602590236,-0.004089329575666933,-0.0022106861357808856,1000,Exploratory paired date-block range. No coverage or causal claim.

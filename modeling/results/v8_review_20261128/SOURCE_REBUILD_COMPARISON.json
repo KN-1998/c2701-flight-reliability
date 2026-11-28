@@ -1,0 +1,87 @@
+{
+  "status": "SOURCE_REBUILD_BYTE_COMPARISON_PASSED",
+  "files_compared": 10,
+  "comparisons": [
+    {
+      "rebuilt": "exact/exact_product_adjudication.csv",
+      "frozen": "modeling/data/taf_v8/exact_product_adjudication.csv",
+      "bytes": 12621,
+      "rebuilt_sha256": "a055504799cf7dd7479a823556dc5021bf074694718c45546b16e3cb0c2b7c7e",
+      "frozen_sha256": "a055504799cf7dd7479a823556dc5021bf074694718c45546b16e3cb0c2b7c7e",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "exact/taf_correction_manifest.json",
+      "frozen": "modeling/data/taf_v8/taf_correction_manifest.json",
+      "bytes": 1731,
+      "rebuilt_sha256": "942a1b0b0467511bbab11711e03355dac46b2c9f22092117a130e018faa64b5e",
+      "frozen_sha256": "942a1b0b0467511bbab11711e03355dac46b2c9f22092117a130e018faa64b5e",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "exact/taf_prevailing_corrected.csv.gz",
+      "frozen": "modeling/data/taf_v8/taf_prevailing_corrected.csv.gz",
+      "bytes": 4873685,
+      "rebuilt_sha256": "29e0d72c5bb9a4d0d9ee2596c29a11823846ab3f9135f9017bcb661bdc95d853",
+      "frozen_sha256": "29e0d72c5bb9a4d0d9ee2596c29a11823846ab3f9135f9017bcb661bdc95d853",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "exact/taf_prevailing_vrb_sensitivity.csv.gz",
+      "frozen": "modeling/data/taf_v8/taf_prevailing_vrb_sensitivity.csv.gz",
+      "bytes": 4878477,
+      "rebuilt_sha256": "e2acdba8eab119bdf062a4238f2fc5a2fffc3c7abb7a4016b97fa55737f23761",
+      "frozen_sha256": "e2acdba8eab119bdf062a4238f2fc5a2fffc3c7abb7a4016b97fa55737f23761",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "exact/taf_vrb_sensitivity_manifest.json",
+      "frozen": "modeling/data/taf_v8/taf_vrb_sensitivity_manifest.json",
+      "bytes": 8461,
+      "rebuilt_sha256": "07845f9c41d6fd196baf50f2e9d7d2af74c7240d6a6460092b8acef381a2b931",
+      "frozen_sha256": "07845f9c41d6fd196baf50f2e9d7d2af74c7240d6a6460092b8acef381a2b931",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "exact/vrb_sensitivity_by_station_month.csv",
+      "frozen": "modeling/data/taf_v8/vrb_sensitivity_by_station_month.csv",
+      "bytes": 4786,
+      "rebuilt_sha256": "4f88ffd4a22aaa3ea9741993561e5f2f24843da37de4b4fe45aa89f44c0a4aa4",
+      "frozen_sha256": "4f88ffd4a22aaa3ea9741993561e5f2f24843da37de4b4fe45aa89f44c0a4aa4",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "extended/diagnostic_inventory.csv",
+      "frozen": "modeling/data/taf_v8/extended_exact/diagnostic_inventory.csv",
+      "bytes": 2597,
+      "rebuilt_sha256": "4fbc22d515789b8aea2b8d61dd98462b6b3a561e8470657fbff3a402c132a16f",
+      "frozen_sha256": "4fbc22d515789b8aea2b8d61dd98462b6b3a561e8470657fbff3a402c132a16f",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "extended/exact_product_adjudication.csv",
+      "frozen": "modeling/data/taf_v8/extended_exact/exact_product_adjudication.csv",
+      "bytes": 24425,
+      "rebuilt_sha256": "9735dfc194df6db8dd88495694604540b13903252a57f01d585ac0beef9dbaa9",
+      "frozen_sha256": "9735dfc194df6db8dd88495694604540b13903252a57f01d585ac0beef9dbaa9",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "extended/taf_correction_manifest.json",
+      "frozen": "modeling/data/taf_v8/extended_exact/taf_correction_manifest.json",
+      "bytes": 1643,
+      "rebuilt_sha256": "91589118f69eaa10add456c3f7f7150f618693a3c1b43fd8c47e5c1f8922df56",
+      "frozen_sha256": "91589118f69eaa10add456c3f7f7150f618693a3c1b43fd8c47e5c1f8922df56",
+      "byte_identical": true
+    },
+    {
+      "rebuilt": "extended/taf_prevailing_corrected.csv.gz",
+      "frozen": "modeling/data/taf_v8/extended_exact/taf_prevailing_corrected.csv.gz",
+      "bytes": 4873691,
+      "rebuilt_sha256": "f0b735f76de5dcd677f2b22e707cd2f76ce5dbf0b9f154a7d453c88c2214992b",
+      "frozen_sha256": "f0b735f76de5dcd677f2b22e707cd2f76ce5dbf0b9f154a7d453c88c2214992b",
+      "byte_identical": true
+    }
+  ],
+  "scope": "Deterministic reconstruction from archived raw bulletins, not a new online source retrieval."
+}

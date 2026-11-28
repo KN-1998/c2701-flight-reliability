@@ -1,7 +1,7 @@
 {
   "status": "SOURCE_AUDIT_INCOMPLETE",
   "all_substantive_assumptions_justified": false,
-  "assumptions_registered": 80,
+  "assumptions_registered": 92,
   "core_formulas_primary_text_verified": [
     "P1 PDF p4",
     "P2 PDF p5"
@@ -15,7 +15,7 @@
     "Verify booking-time schedule snapshots, timestamped inputs, and other event conditions",
     "Verify transport to 2027 before making live forecasts"
   ],
-  "review_revision": "v6 modeling intake/replay audit 2026-11-27: saved history retained, 14 new explicit assumptions/decisions, source chronology preserved.",
+  "review_revision": "v8 independent offline source audit, branch exposure and frozen refits 2026-11-28; historical flags retain earlier scopes.",
   "core_full_reading": {
     "P1": "PDF pp1-32, including references and appendix",
     "P2": "PDF pp1-25, including references",
@@ -110,5 +110,24 @@
       "2026-12"
     ],
     "acceptance": "../results/v8_20261128/ACCEPTANCE.json"
+  },
+  "v8_independent_review": {
+    "base_commit": "fbfb2bfa66a0d32b440e4334fe0a187076bde64c",
+    "targeted_raw_products": 48,
+    "adjudicated_prevailing_groups": 186,
+    "actual_model_input_repair_segments": 51,
+    "raw_vrb_challenge_products": 20,
+    "all_archived_weather_semantics_verified": false,
+    "source_rebuild_files_byte_identical": 10,
+    "frozen_model_groups_refitted": 5,
+    "original_saved_csv_tables_compared": 90,
+    "additional_prepare_diagnostic_tables_compared": 3,
+    "tests": 150,
+    "new_assumption_entries": 12,
+    "all_assumptions_justified": false,
+    "new_unseen_validation": false,
+    "actual_receipt_and_booking_snapshot_verified": false,
+    "live_2027_prediction_authorized": false,
+    "results": "../results/v8_review_20261128"
   }
 }

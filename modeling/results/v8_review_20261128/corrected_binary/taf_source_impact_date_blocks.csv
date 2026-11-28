@@ -1,0 +1,7 @@
+threshold_minutes,contrast,block_days,n,estimate,low,high,valid_reps,interpretation
+15,revised_taf_minus_original_taf,1,1373557,-3.1304565355518842e-06,-5.226913041959429e-06,-1.1452920774077985e-06,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,revised_taf_minus_original_taf,7,1373557,-3.1304565355518842e-06,-6.297820837770255e-06,-6.352676320874549e-07,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,revised_taf_minus_original_taf,14,1373557,-3.1304565355518842e-06,-6.687176085285677e-06,-6.527555858681303e-07,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,revised_taf_minus_original_taf,1,1373557,-8.405852647147693e-07,-2.4949927390436343e-06,1.037641257543048e-06,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,revised_taf_minus_original_taf,7,1373557,-8.405852647147693e-07,-3.1804378882875773e-06,1.1373108527208035e-06,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,revised_taf_minus_original_taf,14,1373557,-8.405852647147693e-07,-3.2366523540050873e-06,1.507294996783556e-06,1000,Exploratory paired date-block range. No coverage or causal claim.

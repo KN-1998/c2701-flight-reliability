@@ -1,0 +1,30 @@
+{
+  "status": "BRANCH_CHECKED_PASS_MATCHES_INITIAL",
+  "tables": [
+    {
+      "path": "audit_by_month.csv",
+      "sha256": "3e3edd751153e743ccb44c0bef5d563074ccc758c0288b40820598f5cce7b7c6",
+      "byte_identical_between_passes": true
+    },
+    {
+      "path": "model_repair_population_exposure.csv",
+      "sha256": "65c699ef41c5d5368732862ab9e8b99896314fd2f43c789a38a6db0f5be33e85",
+      "byte_identical_between_passes": true
+    },
+    {
+      "path": "reporting_carrier_coverage.csv",
+      "sha256": "0f8e2e338114da77ab658f73b4bbf3f6de62ea1541d2bf0b9491c81ae8978d90",
+      "byte_identical_between_passes": true
+    },
+    {
+      "path": "shared_branch_repair_exposure.csv",
+      "sha256": "274e9b6275cf725f370fce41a7604358cf0b83ed0dcfc71308fdcf9e10c0c261",
+      "byte_identical_between_passes": true
+    },
+    {
+      "path": "unknown_records.csv",
+      "sha256": "f6398a55273148ed916402b1e440f2943036b4f11e8172483ab2b421a4f016dd",
+      "byte_identical_between_passes": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+scenario,branch,role,n,events,model_field_repair_matches,sample_identity_sha256,scope
+primary_exact,cancel,fit_pool,2415385,35838,524,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,cancel,fit_sample,50000,758,9,e02002c0d5befe848ac017585133de0c20faa738026dc1050b2459f05674adf8,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,cancel,calibration,510895,6587,362,90eab787b9ec906cac9a6acf94c04b86b2967ab24a3a4dc04e9a9df5d9982e14,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,divert_given_not_cancel,fit_pool,2379547,5975,524,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,divert_given_not_cancel,fit_sample,50000,136,13,9005199a86d169fb0ecad772d5b97bfac49ee85baa77e7135d63024ff8844ae9,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,divert_given_not_cancel,calibration,504308,1468,351,06cf08af32b920575b8d2be90476b03759afe2e4a664d9f19ed0b0193fdd4448,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,delay60_given_completed,fit_pool,2373572,174301,524,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,delay60_given_completed,fit_sample,50000,3760,13,832782ab8e40ae127aaea8e2bcb5ef562d5dbeeecfe6eaf930229f1dc8194290,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,delay60_given_completed,calibration,502840,48155,351,3d9d93529382abb450f546531750cdfbc16cec7be2727fb7df8669eeeea78ee5,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,delay15_given_completed_and_below60,fit_pool,2199271,348828,503,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,delay15_given_completed_and_below60,fit_sample,50000,7905,11,9e969eaee108ca004cd11420d0aeb1ed049caad158a1eb502ccbf967d3e70189,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+primary_exact,delay15_given_completed_and_below60,calibration,454685,80986,308,aabd7d37fabf1bb5975ab38a33b511d210a91bbca6c4028b3b3ef8f48769946b,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,cancel,fit_pool,2415385,35838,265,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,cancel,fit_sample,50000,758,10,e02002c0d5befe848ac017585133de0c20faa738026dc1050b2459f05674adf8,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,cancel,calibration,510895,6587,0,90eab787b9ec906cac9a6acf94c04b86b2967ab24a3a4dc04e9a9df5d9982e14,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,divert_given_not_cancel,fit_pool,2379547,5975,264,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,divert_given_not_cancel,fit_sample,50000,136,7,9005199a86d169fb0ecad772d5b97bfac49ee85baa77e7135d63024ff8844ae9,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,divert_given_not_cancel,calibration,504308,1468,0,06cf08af32b920575b8d2be90476b03759afe2e4a664d9f19ed0b0193fdd4448,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,delay60_given_completed,fit_pool,2373572,174301,264,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,delay60_given_completed,fit_sample,50000,3760,4,832782ab8e40ae127aaea8e2bcb5ef562d5dbeeecfe6eaf930229f1dc8194290,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,delay60_given_completed,calibration,502840,48155,0,3d9d93529382abb450f546531750cdfbc16cec7be2727fb7df8669eeeea78ee5,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,delay15_given_completed_and_below60,fit_pool,2199271,348828,256,,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,delay15_given_completed_and_below60,fit_sample,50000,7905,7,9e969eaee108ca004cd11420d0aeb1ed049caad158a1eb502ccbf967d3e70189,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates
+additional_exact,delay15_given_completed_and_below60,calibration,454685,80986,0,aabd7d37fabf1bb5975ab38a33b511d210a91bbca6c4028b3b3ef8f48769946b,Reconstructed ordered draws; same frame/risk sets/seed/cap as both fitted candidates

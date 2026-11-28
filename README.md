@@ -1,4 +1,12 @@
-﻿# C2701 v8 TAF 来源修正与复算
+﻿# C2701 v8 独立建模复核（2026-11-28）
+
+先读 [新交接](V8_独立复核与建模过程交接.md)、[两核心公式与完整过程](modeling/docs/V8_INDEPENDENT_MODELING_REVIEW_20261128.md) 和 [三角色要求](modeling/docs/TEAM_REQUIREMENTS_V8_REVIEW_20261128.md)。五组完整重拟合、90+3表对账、150测试通过；逐分支修正暴露另算，不挪用二分类数字。**仍是历史参考，不利天气低估与真实购票信息缺口未消除。**
+
+下方保留原v8及此前交接；旧计数/门禁只对应当时，当前测试以 `modeling/results/v8_review_20261128/testing_final/` 为准。
+
+---
+
+# C2701 v8 TAF 来源修正与复算
 
 从 [v8 复算交接](V8_TAF修正与复算交接.md) 查看原报判决、配对分数、共享五叶和后续月份门禁。MATLAB 第 9 图见 [图表索引](modeling/figures/v8/FIGURE_INDEX.md)。
 

@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-28 Asia/Shanghai",
+  "base_commit": "fbfb2bfa66a0d32b440e4334fe0a187076bde64c",
+  "steps": [
+    {
+      "step": "exact_source",
+      "exit_code": 0,
+      "seconds": 13.195,
+      "arguments": [
+        "correct_taf_v8.py",
+        "--out",
+        "$REVIEW_WORK\\exact"
+      ],
+      "log_sha256": "942a1b0b0467511bbab11711e03355dac46b2c9f22092117a130e018faa64b5e"
+    },
+    {
+      "step": "vrb_source",
+      "exit_code": 0,
+      "seconds": 19.226,
+      "arguments": [
+        "correct_taf_v8.py",
+        "--out",
+        "$REVIEW_WORK\\exact",
+        "--vrb-sensitivity"
+      ],
+      "log_sha256": "040c47cf7a3b0c1603ff2d01c654a18ed581086623044361560ddb90e7ec5b60"
+    },
+    {
+      "step": "extended_screen",
+      "exit_code": 0,
+      "seconds": 15.477,
+      "arguments": [
+        "correct_taf_v8.py",
+        "--segments",
+        "$REVIEW_WORK\\exact\\taf_prevailing_corrected.csv.gz",
+        "--out",
+        "$REVIEW_WORK\\extended",
+        "--screen"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "extended_source",
+      "exit_code": 0,
+      "seconds": 13.395,
+      "arguments": [
+        "correct_taf_v8.py",
+        "--segments",
+        "$REVIEW_WORK\\exact\\taf_prevailing_corrected.csv.gz",
+        "--flags",
+        "$REVIEW_WORK\\extended\\diagnostic_inventory.csv",
+        "--raw",
+        "modeling/data/taf_v8/extended_exact/original_products",
+        "--out",
+        "$REVIEW_WORK\\extended"
+      ],
+      "log_sha256": "91589118f69eaa10add456c3f7f7150f618693a3c1b43fd8c47e5c1f8922df56"
+    },
+    {
+      "step": "v7_evidence",
+      "exit_code": 0,
+      "seconds": 3.035,
+      "arguments": [
+        "review_v7_evidence.py",
+        "--results",
+        "modeling/results/v7_20261128",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\V7_EVIDENCE_RECHECK.json"
+      ],
+      "log_sha256": "2579e836da201456988719eaefb38c217fec51d7103bbf4a6b8f3c66dd05d367"
+    },
+    {
+      "step": "corrected_binary",
+      "exit_code": 0,
+      "seconds": 237.594,
+      "arguments": [
+        "run_weather_v8.py",
+        "--taf",
+        "$REVIEW_WORK\\exact\\taf_prevailing_corrected.csv.gz",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\corrected_binary"
+      ],
+      "log_sha256": "90db484fb14efecd5fff510d0e9957bcc27fca2cd8922f92e64301e1f9517366"
+    },
+    {
+      "step": "vrb_sensitivity",
+      "exit_code": 0,
+      "seconds": 240.186,
+      "arguments": [
+        "run_weather_v8.py",
+        "--taf",
+        "$REVIEW_WORK\\exact\\taf_prevailing_vrb_sensitivity.csv.gz",
+        "--reference",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\corrected_binary",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\vrb_sensitivity"
+      ],
+      "log_sha256": "90db484fb14efecd5fff510d0e9957bcc27fca2cd8922f92e64301e1f9517366"
+    },
+    {
+      "step": "joint",
+      "exit_code": 0,
+      "seconds": 303.494,
+      "arguments": [
+        "weather_joint_v8.py",
+        "--taf",
+        "$REVIEW_WORK\\exact\\taf_prevailing_corrected.csv.gz",
+        "--corrected-weather",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\corrected_binary\\taf_monthly.csv",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\joint"
+      ],
+      "log_sha256": "8bce1dbe43436ae1c8bf1a9b1470e1f2f52d4f239eb9cbc48fb71c285736b667"
+    },
+    {
+      "step": "extended_exact_binary",
+      "exit_code": 0,
+      "seconds": 239.768,
+      "arguments": [
+        "run_weather_v8.py",
+        "--taf",
+        "$REVIEW_WORK\\extended\\taf_prevailing_corrected.csv.gz",
+        "--reference",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\corrected_binary",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\extended_exact_binary"
+      ],
+      "log_sha256": "90db484fb14efecd5fff510d0e9957bcc27fca2cd8922f92e64301e1f9517366"
+    },
+    {
+      "step": "extended_exact_joint",
+      "exit_code": 0,
+      "seconds": 296.328,
+      "arguments": [
+        "weather_joint_v8.py",
+        "--taf",
+        "$REVIEW_WORK\\extended\\taf_prevailing_corrected.csv.gz",
+        "--corrected-weather",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\extended_exact_binary\\taf_monthly.csv",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\extended_exact_joint"
+      ],
+      "log_sha256": "8bce1dbe43436ae1c8bf1a9b1470e1f2f52d4f239eb9cbc48fb71c285736b667"
+    },
+    {
+      "step": "source_exposure",
+      "exit_code": 0,
+      "seconds": 116.188,
+      "arguments": [
+        "audit_taf_repair_exposure_v8.py",
+        "--out",
+        "$REPOSITORY\\modeling\\results\\v8_review_20261128\\source_exposure"
+      ],
+      "log_sha256": "5c3dda87140ad41289f9420c21aa7bd77e8bb5f78efb3bd9dccb4bc334bc4da0"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "path_tokens": {
+    "$REPOSITORY": "repository root",
+    "$REVIEW_WORK": "external independent source reconstruction directory"
+  },
+  "raw_logs": "Retained locally outside public payload; SHA-256 above records actual logs. No new online source retrieval claimed.",
+  "all_processes_exited_zero": true,
+  "new_unseen_validation": false,
+  "live_prediction_authorized": false
+}

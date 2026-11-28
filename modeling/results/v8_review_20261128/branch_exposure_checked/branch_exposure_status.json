@@ -1,0 +1,8 @@
+{
+  "status": "BRANCH_SOURCE_EXPOSURE_RECONSTRUCTED",
+  "source_audit_sha256": "a362ac78496c302416aa70e0d2d4232f34d43d09d647601a257e21fd3434a8a3",
+  "reference_risk_counts_sha256": "4e62d3f0dd0f627fffc515a4e501a616b9bdd95c08489eb75b19975cbb578750",
+  "no_model_refit_in_this_audit": true,
+  "binary_sample_is_not_every_branch_sample": true,
+  "live_prediction_authorized": false
+}

@@ -1,0 +1,13 @@
+threshold_minutes,contrast,block_days,n,estimate,low,high,valid_reps,interpretation
+15,shared_schedule_plus_origin_taf_minus_shared_schedule,1,1373557,-0.005386567185423196,-0.006791611206555132,-0.004205941265087197,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,shared_schedule_plus_origin_taf_minus_shared_schedule,7,1373557,-0.005386567185423196,-0.007110050169917174,-0.004072366827425517,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,shared_schedule_plus_origin_taf_minus_shared_schedule,14,1373557,-0.005386567185423196,-0.007215728587976901,-0.004117587037154622,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,shared_taf_with_schedule_fallback_minus_shared_schedule,1,1407837,-0.005255407453780749,-0.006646051752530121,-0.004072473906594962,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,shared_taf_with_schedule_fallback_minus_shared_schedule,7,1407837,-0.005255407453780749,-0.006975034257477307,-0.003986886083002358,1000,Exploratory paired date-block range. No coverage or causal claim.
+15,shared_taf_with_schedule_fallback_minus_shared_schedule,14,1407837,-0.005255407453780749,-0.007102981556309341,-0.004043681921431389,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,shared_schedule_plus_origin_taf_minus_shared_schedule,1,1373557,-0.0030318346233995847,-0.0040272800923200165,-0.002139409910112952,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,shared_schedule_plus_origin_taf_minus_shared_schedule,7,1373557,-0.0030318346233995847,-0.004228562692288233,-0.002126798000574371,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,shared_schedule_plus_origin_taf_minus_shared_schedule,14,1373557,-0.0030318346233995847,-0.00428411740780524,-0.0021832977649283644,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,shared_taf_with_schedule_fallback_minus_shared_schedule,1,1407837,-0.002958011239804653,-0.003929247727688797,-0.0020880793053596465,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,shared_taf_with_schedule_fallback_minus_shared_schedule,7,1407837,-0.002958011239804653,-0.00412856528013507,-0.002087090890123419,1000,Exploratory paired date-block range. No coverage or causal claim.
+60,shared_taf_with_schedule_fallback_minus_shared_schedule,14,1407837,-0.002958011239804653,-0.004206558456929496,-0.002128589428537696,1000,Exploratory paired date-block range. No coverage or causal claim.

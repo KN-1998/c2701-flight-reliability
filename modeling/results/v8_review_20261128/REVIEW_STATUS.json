@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-28 Asia/Shanghai",
+  "compiled_at": "2026-11-28T22:35:28.177570+08:00",
+  "base_commit": "fbfb2bfa66a0d32b440e4334fe0a187076bde64c",
+  "status": "TARGETED_SOURCE_AUDIT_AND_FROZEN_REPLAYS_PASSED_FULL_PROVENANCE_PENDING",
+  "tests": {
+    "tests_run": 150,
+    "failures": 0,
+    "errors": 0,
+    "successful": true,
+    "evidence_level": "numeric/integration checks, NOT empirical validation"
+  },
+  "original_tests_rerun": 126,
+  "new_regression_tests": 24,
+  "source": {
+    "archived_raw_products": 48,
+    "prevailing_groups": 186,
+    "segment_rows_checked_per_stage": 362285,
+    "actual_model_input_repair_segments": 51,
+    "separate_vrb_raw_challenge": 20,
+    "new_online_source_retrieval": false,
+    "all_archive_semantics_verified": false
+  },
+  "replay": {
+    "complete_refitted_groups": 5,
+    "original_csv_tables": 90,
+    "additional_prepare_diagnostics": 3,
+    "maximum_observed_abs_difference": 2.034994395216927e-11,
+    "absolute_tolerance": 1e-10,
+    "source_rebuild_byte_identical_files": 10,
+    "environment": {
+      "python": "3.12.16",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1"
+    }
+  },
+  "branch_exposure": "branch_exposure_checked/branch_exposure_status.json",
+  "branch_recheck": "BRANCH_RECHECK_COMPARISON.json",
+  "audit_implementation_sha256": {
+    "review_v8_sources.py": "8543b2d53ce94d9be9dbf1140f9312bc97ebef7e58e5800353895f91e4bd6ff0",
+    "audit_v8_branch_exposure.py": "5cb0f62563aee120831457149ee4738214d931c7072e22feae8ec61526051f0d",
+    "review_v8_results.py": "406f4dd09f2faf538f7bb6c9eda87f455b8178a254589b46356db2fdb266cefd"
+  },
+  "assumptions_registered": 92,
+  "all_substantive_assumptions_justified": false,
+  "production_model_algorithms_changed": false,
+  "frozen_paths_confirmed_unchanged": [
+    "modeling/data",
+    "modeling/literature",
+    "modeling/figures",
+    "modeling/results/v8_20261128",
+    "modeling/results/v7_20261128",
+    "modeling/results/v7_review_20261128",
+    "modeling/results/implementation_v6",
+    "modeling/results/review_v6_20261127",
+    "modeling/results/v6_integrity_20261128",
+    "modeling/results/v6_integrity_acceptance_20261128",
+    "modeling/results/validation_v5"
+  ],
+  "new_unseen_validation": false,
+  "real_booking_snapshot_and_taf_receipt_times_verified": false,
+  "live_prediction_authorized": false,
+  "joint_distribution_structurally_coherent": true,
+  "operational_joint_card_authorized": false,
+  "matlab_rerun_or_figure_regeneration": false,
+  "figure09_png_visually_inspected": true,
+  "review_guide": "V8_独立复核与建模过程交接.md",
+  "independent_scope": "Independent semantic/checker implementation and full refits; same archived inputs and previously inspected outcomes, not independent newly collected observations.",
+  "external_logs": "Full process logs and exact publication/ZIP receipts retained in workspace outside package. Published commit and ZIP digest are external to avoid circular self-reference."
+}

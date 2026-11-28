@@ -1,0 +1,321 @@
+{
+  "status": "OFFLINE_EXACT_SOURCE_AUDIT_PASSED",
+  "stages": {
+    "primary_exact": {
+      "counts": {
+        "all_segments": 362285,
+        "adjudicated_groups": 49,
+        "unchanged": 22,
+        "text_or_relation_repaired": 8,
+        "feature_fields_repaired": 19
+      },
+      "changed_fields": {
+        "ceiling_ft_agl": 18,
+        "ceiling_status": 7,
+        "gust_kt": 1,
+        "source_forecast_text": 9,
+        "visibility_relation": 6,
+        "weather_codes": 18,
+        "wind_speed_kt": 1
+      },
+      "model_input_changed_segments": 19,
+      "changed_model_keys": [
+        {
+          "station": "KATL",
+          "product_id": "202601071258-KFFC-FTUS42-TAFATL-AAA",
+          "valid_from_utc": "2026-01-08T07:00:00Z"
+        },
+        {
+          "station": "KEWR",
+          "product_id": "202405050237-KOKX-FTUS41-TAFEWR-AAA",
+          "valid_from_utc": "2024-05-05T03:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202304230256-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2023-04-23T03:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202304230520-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2023-04-23T06:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202304230858-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2023-04-23T09:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202305052320-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2023-05-06T00:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202307220302-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2023-07-22T03:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202309232320-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2023-09-24T00:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202309240247-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2023-09-24T03:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202309240900-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2023-09-24T09:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202403162338-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2024-03-17T00:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202403170252-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2024-03-17T03:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202403170520-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2024-03-17T06:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202403212101-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2024-03-21T21:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202406121720-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2024-06-12T18:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202406122117-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2024-06-12T21:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202406182320-KLOT-FTUS43-TAFORD",
+          "valid_from_utc": "2024-06-19T00:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202406190232-KLOT-FTUS43-TAFORD-AAA",
+          "valid_from_utc": "2024-06-19T03:00:00Z"
+        },
+        {
+          "station": "KORD",
+          "product_id": "202406190330-KLOT-FTUS43-TAFORD-AAB",
+          "valid_from_utc": "2024-06-19T04:00:00Z"
+        }
+      ],
+      "source_products": 20,
+      "input_sha256": {
+        "before": "a39fd8434590b1c7241f325ff50bfbe82d2f5d041dd87320a7753e469608f73d",
+        "after": "29e0d72c5bb9a4d0d9ee2596c29a11823846ab3f9135f9017bcb661bdc95d853",
+        "decisions": "a055504799cf7dd7479a823556dc5021bf074694718c45546b16e3cb0c2b7c7e",
+        "source_manifest": "b5fb5e96bc9ab462ed8f4f6bea22e12e1cf9fbce7a7257e59e2df73f84f2e665"
+      }
+    },
+    "additional_exact": {
+      "counts": {
+        "all_segments": 362285,
+        "adjudicated_groups": 137,
+        "unchanged": 95,
+        "text_or_relation_repaired": 3,
+        "feature_fields_repaired": 39
+      },
+      "changed_fields": {
+        "gust_kt": 12,
+        "source_forecast_text": 5,
+        "weather_codes": 7,
+        "wind_speed_kt": 32
+      },
+      "model_input_changed_segments": 32,
+      "changed_model_keys": [
+        {
+          "station": "KEWR",
+          "product_id": "202304052340-KOKX-FTUS41-TAFEWR",
+          "valid_from_utc": "2023-04-06T04:00:00Z"
+        },
+        {
+          "station": "KEWR",
+          "product_id": "202304060240-KOKX-FTUS41-TAFEWR-AAA",
+          "valid_from_utc": "2023-04-06T04:00:00Z"
+        },
+        {
+          "station": "KEWR",
+          "product_id": "202304060520-KOKX-FTUS41-TAFEWR",
+          "valid_from_utc": "2023-04-06T06:00:00Z"
+        },
+        {
+          "station": "KEWR",
+          "product_id": "202403150540-KOKX-FTUS41-TAFEWR",
+          "valid_from_utc": "2024-03-15T06:00:00Z"
+        },
+        {
+          "station": "KEWR",
+          "product_id": "202603120535-KOKX-FTUS41-TAFEWR",
+          "valid_from_utc": "2026-03-12T06:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202301032323-KOKX-FTUS41-TAFLGA",
+          "valid_from_utc": "2023-01-04T00:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202304052340-KOKX-FTUS41-TAFLGA",
+          "valid_from_utc": "2023-04-06T04:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202304060240-KOKX-FTUS41-TAFLGA-AAA",
+          "valid_from_utc": "2023-04-06T04:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202304060520-KOKX-FTUS41-TAFLGA",
+          "valid_from_utc": "2023-04-06T06:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202304230156-KOKX-FTUS41-TAFLGA-AAA",
+          "valid_from_utc": "2023-04-23T03:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202403150540-KOKX-FTUS41-TAFLGA",
+          "valid_from_utc": "2024-03-15T06:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202403150839-KOKX-FTUS41-TAFLGA-AAA",
+          "valid_from_utc": "2024-03-15T09:00:00Z"
+        },
+        {
+          "station": "KLGA",
+          "product_id": "202603120535-KOKX-FTUS41-TAFLGA",
+          "valid_from_utc": "2026-03-12T06:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251130-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-25T12:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251130-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T02:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251501-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-25T15:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251501-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-26T02:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251720-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-25T18:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251720-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T02:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301251720-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T16:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301252101-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-25T21:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301252101-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-26T02:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301252101-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-26T16:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301252337-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T00:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301252337-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T02:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301252337-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T16:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301260256-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-26T03:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301260256-KMTR-FTUS46-TAFSFO-AAA",
+          "valid_from_utc": "2023-01-26T16:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301260520-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T06:00:00Z"
+        },
+        {
+          "station": "KSFO",
+          "product_id": "202301260520-KMTR-FTUS46-TAFSFO",
+          "valid_from_utc": "2023-01-26T16:00:00Z"
+        },
+        {
+          "station": "PHNL",
+          "product_id": "202601141359-PHFO-FTPA31-TAFHNL-AAA",
+          "valid_from_utc": "2026-01-14T14:00:00Z"
+        },
+        {
+          "station": "PHNL",
+          "product_id": "202601141437-PHFO-FTPA31-TAFHNL-AAB",
+          "valid_from_utc": "2026-01-14T15:00:00Z"
+        }
+      ],
+      "source_products": 28,
+      "input_sha256": {
+        "before": "29e0d72c5bb9a4d0d9ee2596c29a11823846ab3f9135f9017bcb661bdc95d853",
+        "after": "f0b735f76de5dcd677f2b22e707cd2f76ce5dbf0b9f154a7d453c88c2214992b",
+        "decisions": "9735dfc194df6db8dd88495694604540b13903252a57f01d585ac0beef9dbaa9",
+        "source_manifest": "41703aa23bfbcc029aab2de98a968e8821b844a137139aa96caa8f02af60a782"
+      }
+    }
+  },
+  "vrb_challenge": {
+    "samples": 20,
+    "products_overlapping_exact": 0,
+    "scope": "Targeted fixed-hash challenge, not a corpus-wide random accuracy estimate"
+  },
+  "new_network_retrieval": false,
+  "all_archived_weather_semantics_verified": false,
+  "live_prediction_authorized": false
+}
